@@ -267,7 +267,7 @@ skip = False
 for i, line in enumerate(lines):
     if line.strip().startswith('//CachyOS ('):
         block_text = ''.join(lines[i:i+7])
-        if f'rootflags=subvol=/@{env} ' in block_text:
+        if f'rootflags=subvol=/@${env} ' in block_text:
             skip = True
             continue
     if skip:
